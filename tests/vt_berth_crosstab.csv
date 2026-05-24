@@ -1,0 +1,8 @@
+VesselType,Berth 1 South,Berth 1 West,Berth 2 South,Berth 2 West,Berth 3 West,Berth 4 West,Berth BD1,Berth BD2,Berth BD3,Berth C,Berth CTB1,Berth CTB2,Berth CTB3,Berth CTB4,Berth JD1,Berth JD2,Berth JD3,Berth JD4,Berth JD5,Berth JD6,Berth SCB1,Berth SCB2,Berth SCB3
+Bulk Dry,5,0,0,0,6,2,0,0,0,3,0,0,0,0,3,9,15,6,16,16,0,0,0
+Chemical,0,15,9,11,0,0,35,50,7,2,0,0,0,0,0,3,0,9,0,13,0,0,0
+Container,0,0,0,0,0,0,0,0,0,0,53,39,84,5,0,0,0,0,0,1,32,51,96
+General Cargo,16,1,2,1,11,8,0,0,0,2,0,2,4,0,6,11,5,13,17,24,28,5,3
+Oil,0,0,0,0,0,0,26,5,74,0,0,0,0,0,0,1,0,4,0,0,0,0,0
+Other Dry Cargo,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,2,0,0,0,0,0,0
+Ro-Ro Cargo,0,0,0,2,1,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0,0,0,0

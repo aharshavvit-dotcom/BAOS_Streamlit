@@ -1,0 +1,142 @@
+[
+  {
+    "rank": 1,
+    "code": "4322",
+    "name": "Berth BD2",
+    "conf": 63.8,
+    "suit": 7.1
+  },
+  {
+    "rank": 2,
+    "code": "7785",
+    "name": "Berth JD4",
+    "conf": 62.9,
+    "suit": 11.6
+  },
+  {
+    "rank": 3,
+    "code": "2640",
+    "name": "Berth JD2",
+    "conf": 61.1,
+    "suit": 6.6
+  },
+  {
+    "rank": 4,
+    "code": "21950",
+    "name": "Berth CTB4",
+    "conf": 60.9,
+    "suit": 1.0
+  },
+  {
+    "rank": 5,
+    "code": "21947",
+    "name": "Berth CTB1",
+    "conf": 60.6,
+    "suit": 7.4
+  },
+  {
+    "rank": 6,
+    "code": "21949",
+    "name": "Berth CTB3",
+    "conf": 60.3,
+    "suit": 5.0
+  },
+  {
+    "rank": 7,
+    "code": "21944",
+    "name": "Berth SCB1",
+    "conf": 59.9,
+    "suit": 14.0
+  },
+  {
+    "rank": 8,
+    "code": "2172",
+    "name": "Berth JD1",
+    "conf": 59.8,
+    "suit": 2.7
+  },
+  {
+    "rank": 9,
+    "code": "3141",
+    "name": "Berth 4 West",
+    "conf": 59.7,
+    "suit": 1.6
+  },
+  {
+    "rank": 10,
+    "code": "21946",
+    "name": "Berth SCB3",
+    "conf": 59.7,
+    "suit": 1.0
+  },
+  {
+    "rank": 11,
+    "code": "5355",
+    "name": "Berth BD1",
+    "conf": 59.5,
+    "suit": 1.8
+  },
+  {
+    "rank": 12,
+    "code": "21948",
+    "name": "Berth CTB2",
+    "conf": 59.0,
+    "suit": 1.0
+  },
+  {
+    "rank": 13,
+    "code": "2641",
+    "name": "Berth 2 West",
+    "conf": 58.9,
+    "suit": 1.0
+  },
+  {
+    "rank": 14,
+    "code": "21943",
+    "name": "Berth JD6",
+    "conf": 58.5,
+    "suit": 11.6
+  },
+  {
+    "rank": 15,
+    "code": "2933",
+    "name": "Berth 3 West",
+    "conf": 58.2,
+    "suit": 1.6
+  },
+  {
+    "rank": 16,
+    "code": "21945",
+    "name": "Berth SCB2",
+    "conf": 56.8,
+    "suit": 2.2
+  },
+  {
+    "rank": 17,
+    "code": "8406",
+    "name": "Berth JD5",
+    "conf": 56.0,
+    "suit": 3.2
+  },
+  {
+    "rank": 18,
+    "code": "2308",
+    "name": "Berth 1 South",
+    "conf": 55.7,
+    "suit": 4.7
+  },
+  {
+    "rank": 19,
+    "code": "532",
+    "name": "Berth JD3",
+    "conf": 54.7,
+    "suit": 6.8
+  },
+  {
+    "rank": 20,
+    "code": "8689",
+    "name": "Berth BD3",
+    "conf": 53.2,
+    "suit": 1.9
+  }
+]

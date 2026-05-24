@@ -1,0 +1,118 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions and compiled artifacts
+*.so
+*.dll
+*.dylib
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging and build output
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Test, coverage, and lint caches
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.hypothesis/
+nosetests.xml
+test-results/
+tests/test_output.txt
+tests/evaluation_*.csv
+# Confidential / sensitive project data
+ports/
+sample_data/
+test_data/
+data/
+datasets/
+private_data/
+confidential/
+exports/
+uploads/
+downloads/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Streamlit local runtime and secrets
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# Environment variables and local config
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and runtime dumps
+*.log
+logs/
+*.pid
+*.seed
+*.stackdump
+
+# Generated ML/model artifacts
+*.joblib
+*.onnx
+ports/*/models/*.pkl
+ports/*/models/versions/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-*
+
+# Local scripts or scratch files
+columns_temp.txt

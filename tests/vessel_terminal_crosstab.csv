@@ -1,0 +1,8 @@
+VesselType,Ambedkar Terminal,Chennai Container (CCTL) Terminal,Chennai International (CITPL) Terminal,Jawahar Terminal,Oil Terminal
+Bulk Dry,16,0,0,65,0
+Chemical,37,0,0,25,92
+Container,0,181,179,1,0
+General Cargo,41,6,36,76,0
+Oil,0,0,0,5,105
+Other Dry Cargo,2,0,0,2,0
+Ro-Ro Cargo,28,0,0,0,0

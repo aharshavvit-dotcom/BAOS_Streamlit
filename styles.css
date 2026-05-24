@@ -1,0 +1,503 @@
+/* ═══════════════════════════════════════════════════════════════
+   BAOS AI — Port Berthing Intelligence Design System
+   ═══════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+    --bg: #f0f4f8;
+    --bg-card: #ffffff;
+    --bg-dark: #0f172a;
+    --bg-dark-mid: #1e293b;
+    --accent: #0ea5e9;
+    --accent-dark: #0284c7;
+    --accent-glow: rgba(14, 165, 233, 0.15);
+    --green: #10b981;
+    --green-bg: #ecfdf5;
+    --amber: #f59e0b;
+    --amber-bg: #fffbeb;
+    --red: #ef4444;
+    --red-bg: #fef2f2;
+    --violet: #8b5cf6;
+    --text: #0f172a;
+    --text2: #475569;
+    --text3: #94a3b8;
+    --border: #e2e8f0;
+    --r: 16px;
+    --r-sm: 10px;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* ── Force Light Theme on Main Content ────────────────────────── */
+.stApp {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+}
+
+.stApp>header {
+    display: none !important;
+}
+
+/* Force ALL main-area text/labels to be dark & visible */
+.stMainBlockContainer,
+.stMainBlockContainer * {
+    color: var(--text) !important;
+}
+
+.stMainBlockContainer p,
+.stMainBlockContainer span,
+.stMainBlockContainer label,
+.stMainBlockContainer .stMarkdown,
+.stMainBlockContainer .stMarkdown p {
+    color: var(--text) !important;
+}
+
+/* ── Form Labels — MUST be visible ────────────────────────────── */
+.stMainBlockContainer label,
+.stMainBlockContainer .stTextInput label,
+.stMainBlockContainer .stNumberInput label,
+.stMainBlockContainer .stSelectbox label,
+.stMainBlockContainer .stDateInput label,
+.stMainBlockContainer .stTimeInput label {
+    color: #1e293b !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.2px !important;
+    margin-bottom: 4px !important;
+}
+
+/* ── Form Inputs — Light background, dark text ────────────────── */
+.stMainBlockContainer input,
+.stMainBlockContainer select,
+.stMainBlockContainer textarea,
+.stMainBlockContainer [data-baseweb="input"] input,
+.stMainBlockContainer [data-baseweb="select"] div,
+.stMainBlockContainer .stTextInput input,
+.stMainBlockContainer .stNumberInput input,
+.stMainBlockContainer .stDateInput input,
+.stMainBlockContainer .stTimeInput input {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+}
+
+.stMainBlockContainer [data-baseweb="input"],
+.stMainBlockContainer [data-baseweb="base-input"] {
+    background: #ffffff !important;
+    border-color: #e2e8f0 !important;
+}
+
+.stMainBlockContainer input:focus,
+.stMainBlockContainer [data-baseweb="input"]:focus-within {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 2px var(--accent-glow) !important;
+}
+
+/* Select dropdowns */
+.stMainBlockContainer [data-baseweb="select"]>div {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+}
+
+.stMainBlockContainer [data-baseweb="select"] span,
+.stMainBlockContainer [data-baseweb="select"] div {
+    color: #0f172a !important;
+}
+
+/* Captions / helper text */
+.stMainBlockContainer .stCaption,
+.stMainBlockContainer small {
+    color: #64748b !important;
+}
+
+/* ── Dark Sidebar ─────────────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e2e8f0 !important;
+}
+
+section[data-testid="stSidebar"] label {
+    color: #94a3b8 !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.8px !important;
+}
+
+section[data-testid="stSidebar"] input,
+section[data-testid="stSidebar"] [data-baseweb="select"]>div,
+section[data-testid="stSidebar"] [data-baseweb="input"] {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ── Hero Header ──────────────────────────────────────────────── */
+.hero-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0ea5e9 200%);
+    border-radius: var(--r);
+    padding: 32px 36px;
+    margin-bottom: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+.hero-header * {
+    color: #ffffff !important;
+}
+
+.hero-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #fff !important;
+    margin: 0 0 4px 0;
+    position: relative;
+}
+
+.hero-sub {
+    font-size: 14px;
+    color: #94a3b8 !important;
+    position: relative;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(16, 185, 129, 0.15);
+    color: #10b981 !important;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 12px;
+}
+
+.hero-badge-warn {
+    background: rgba(245, 158, 11, 0.15);
+    color: #f59e0b !important;
+}
+
+.hero-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}
+
+/* ── Recommendation Cards ─────────────────────────────────────── */
+.rec-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r);
+    padding: 0;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.rec-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+    border-color: var(--accent);
+}
+
+.rec-card * {
+    color: var(--text) !important;
+}
+
+.rec-card-rank {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 16px;
+}
+
+.rec-card-rank * {
+    color: white !important;
+}
+
+.rec-card-rank.r1 {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.rec-card-rank.r2 {
+    background: linear-gradient(135deg, #0ea5e9, #0284c7);
+}
+
+.rec-card-rank.r3 {
+    background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+.rec-card-header {
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.rec-card-berth {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--text) !important;
+    margin: 0 0 2px 0;
+}
+
+.rec-card-terminal {
+    font-size: 12px;
+    color: var(--text3) !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.rec-card-body {
+    padding: 16px 24px;
+}
+
+.rec-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.rec-metric {
+    text-align: center;
+    padding: 10px 8px;
+    background: var(--bg);
+    border-radius: var(--r-sm);
+}
+
+.rec-metric-val {
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.rec-metric-label {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text3) !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+}
+
+.rec-proscons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.rec-pro,
+.rec-con {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--text2) !important;
+}
+
+.rec-pro::before {
+    content: '✓';
+    color: var(--green) !important;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.rec-con::before {
+    content: '⚠';
+    color: var(--amber) !important;
+    flex-shrink: 0;
+}
+
+.rec-card-footer {
+    padding: 12px 24px 16px;
+    background: linear-gradient(to right, var(--bg), transparent);
+    font-size: 12px;
+    color: var(--text3) !important;
+    line-height: 1.6;
+}
+
+/* ── Admin Panel ──────────────────────────────────────────────── */
+.admin-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r);
+    padding: 20px 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 16px;
+}
+
+.admin-card * {
+    color: var(--text) !important;
+}
+
+/* ── Model Metrics Cards ──────────────────────────────────────── */
+.model-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r);
+    padding: 20px;
+    box-shadow: var(--shadow);
+}
+
+.model-card * {
+    color: var(--text) !important;
+}
+
+.model-card-title {
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+}
+
+.model-metric {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    font-size: 13px;
+}
+
+.model-metric-label {
+    color: var(--text3) !important;
+}
+
+.model-metric-val {
+    font-weight: 700;
+}
+
+/* ── Animations ───────────────────────────────────────────────── */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.4s ease-out both;
+}
+
+.fade-in-d1 {
+    animation-delay: 0.1s;
+}
+
+.fade-in-d2 {
+    animation-delay: 0.2s;
+}
+
+.fade-in-d3 {
+    animation-delay: 0.3s;
+}
+
+/* ── Streamlit Overrides ──────────────────────────────────────── */
+.stButton>button {
+    border-radius: var(--r-sm) !important;
+    font-weight: 600 !important;
+    padding: 10px 24px !important;
+    transition: all 0.2s !important;
+}
+
+.stButton>button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: var(--shadow-md) !important;
+}
+
+.stButton>button[kind="primary"],
+.stMainBlockContainer .stButton>button[data-testid="stFormSubmitButton"] {
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark)) !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+div[data-testid="stForm"] {
+    border: none !important;
+    padding: 0 !important;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    padding: 10px 20px !important;
+    color: var(--text2) !important;
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    color: var(--accent) !important;
+}
+
+/* ── Metrics ──────────────────────────────────────────────────── */
+.stMainBlockContainer [data-testid="stMetricValue"] {
+    color: var(--text) !important;
+    font-weight: 800 !important;
+}
+
+.stMainBlockContainer [data-testid="stMetricLabel"] {
+    color: var(--text2) !important;
+}
+
+/* ── Expander ─────────────────────────────────────────────────── */
+.stMainBlockContainer .stExpander {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--r) !important;
+}
+
+/* ── Data Table ───────────────────────────────────────────────── */
+.stMainBlockContainer .stDataFrame {
+    border-radius: var(--r-sm) !important;
+}
